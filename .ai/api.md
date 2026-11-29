@@ -16,10 +16,16 @@ Check whether the backend is running.
 
 Response:
 
+```json
 {
   "success": true,
-  "message": "Testbook API is running"
+  "message": "Testbook API is running",
+  "version": "1.0.0",
+  "uptime": "42s",
+  "timestamp": "2026-11-29T12:30:00.000Z",
+  "environment": "development"
 }
+```
 
 ---
 

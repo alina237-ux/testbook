@@ -41,9 +41,14 @@ app.get("/api/activities", optionalAuthenticate, handleGetActivities);
 
 // Health Checks
 app.get("/api/health", (_req, res) => {
+  const uptimeSeconds = Math.floor(process.uptime());
   res.status(200).json({
     success: true,
     message: "Testbook API is running",
+    version: "1.0.0",
+    uptime: `${uptimeSeconds}s`,
+    timestamp: new Date().toISOString(),
+    environment: process.env.NODE_ENV || "development",
   });
 });
 
