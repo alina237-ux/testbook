@@ -73,7 +73,7 @@ Supabase PostgreSQL (13 Tables)  Source Code Files
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/testbook.git
+git clone https://github.com/alina237-ux/testbook.git
 cd testbook
 ```
 
@@ -190,6 +190,13 @@ Comprehensive documentation is available in the `docs/` folder:
 
 ---
 
-## 9. Academic License
+## 9. Contributors & Academic Team
+
+- **Alina Mansoori** ([@alina237-ux](https://github.com/alina237-ux)) — Frontend Architecture, UI/UX, Component Systems, Theme Engine & Project Documentation
+- **Tanmay Yadav** ([@tanmayhitech](https://github.com/tanmayhitech)) — Backend REST APIs, Express Middleware, Database Architecture, and Security Audits
+
+---
+
+## 10. Academic License
 
 Developed as a BCA Minor Project. Distributed under the ISC License.
